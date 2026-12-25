@@ -2,7 +2,7 @@
 
 A Print Layout plugin for **QGIS 3.40+ (3.4x)** and **QGIS 4.x (Qt6)** that adds a **Polygon Text Label** dropdown toolset. Type or paste long paragraphs that automatically wrap inside any hand-drawn, freehand, preset-shape, layout-picked, or Atlas-synced polygon boundary—ideal for cartographic descriptions that follow a country border, island, or custom shape.
 
-## Print Layout Toolbox Tools
+## Print Layout Text Tools
 
 Click the **Add Polygon Text Label** dropdown button in the Print Layout left Toolbox (or **Add Item → Add Polygon Text Label**) to choose from 7 drawing modes:
 
