@@ -8,13 +8,13 @@ Click the **Add Polygon Text Label** dropdown button in the Print Layout left To
 
 | Icon | Tool | How to Use |
 | :---: | :--- | :--- |
-| ![Polygon Trace](polygon_text_label/resources/icon.svg) | **Polygon Text (Trace Nodes)** | Click vertices on the layout page to trace any custom boundary; **right-click** to finish. |
-| ![Freehand](polygon_text_label/resources/icon_freehand.svg) | **Polygon Text (Freehand)** | Hold left-click and drag freely across the page; release to smooth and close the polygon. |
-| ![Ellipse / Circle](polygon_text_label/resources/icon_ellipse.svg) | **Polygon Text (Ellipse / Circle)** | Click and drag an ellipse (hold `Shift` for a 1:1 circle). |
-| ![Star](polygon_text_label/resources/icon_star.svg) | **Polygon Text (Star)** | Click and drag a 5-point star (hold `Shift` for 1:1 proportions). |
-| ![Pentagon](polygon_text_label/resources/icon_pentagon.svg) | **Polygon Text (Pentagon)** | Click and drag a regular pentagon (hold `Shift` for 1:1 proportions). |
-| ![Hexagon](polygon_text_label/resources/icon_hexagon.svg) | **Polygon Text (Hexagon)** | Click and drag a regular hexagon (hold `Shift` for 1:1; press `R` or hold `Alt` while dragging to toggle **Flat-top** / **Pointy-top**). |
-| ![Pick Existing Polygon](polygon_text_label/resources/icon_pick.svg) | **Polygon Text (Pick Existing Polygon)** | Single-click any existing polygon or shape (`Rectangle`, `Triangle`, `Ellipse`) on the layout page to copy its exact boundary. |
+| ![Polygon Trace](resources/icon.svg) | **Polygon Text (Trace Nodes)** | Click vertices on the layout page to trace any custom boundary; **right-click** to finish. |
+| ![Freehand](resources/icon_freehand.svg) | **Polygon Text (Freehand)** | Hold left-click and drag freely across the page; release to smooth and close the polygon. |
+| ![Ellipse / Circle](resources/icon_ellipse.svg) | **Polygon Text (Ellipse / Circle)** | Click and drag an ellipse (hold `Shift` for a 1:1 circle). |
+| ![Star](resources/icon_star.svg) | **Polygon Text (Star)** | Click and drag a 5-point star (hold `Shift` for 1:1 proportions). |
+| ![Pentagon](resources/icon_pentagon.svg) | **Polygon Text (Pentagon)** | Click and drag a regular pentagon (hold `Shift` for 1:1 proportions). |
+| ![Hexagon](resources/icon_hexagon.svg) | **Polygon Text (Hexagon)** | Click and drag a regular hexagon (hold `Shift` for 1:1; press `R` or hold `Alt` while dragging to toggle **Flat-top** / **Pointy-top**). |
+| ![Pick Existing Polygon](resources/icon_pick.svg) | **Polygon Text (Pick Existing Polygon)** | Single-click any existing polygon or shape (`Rectangle`, `Triangle`, `Ellipse`) on the layout page to copy its exact boundary. |
 
 ## Features
 
