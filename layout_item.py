@@ -12,6 +12,7 @@ from qgis.core import (
     QgsLayoutItemAbstractMetadata,
     QgsLayoutItemMap,
     QgsLayoutItemPolygon,
+    QgsMessageLog,
     QgsTextFormat,
     QgsTextRenderer,
 )
@@ -272,8 +273,11 @@ class PolygonTextLayoutItem(QgsLayoutItemPolygon):
             if report_ctx is not None:
                 report_ctx.changed.connect(self._on_atlas_changed)
                 self._atlas_connected = True
-        except Exception:
-            pass
+        except (AttributeError, RuntimeError, TypeError) as exc:
+            QgsMessageLog.logMessage(
+                f"Could not connect atlas signal: {exc}",
+                "Polygon Text Label",
+            )
 
     def _on_atlas_changed(self):
         if self._atlas_sync_enabled:
@@ -379,7 +383,7 @@ class PolygonTextLayoutItem(QgsLayoutItemPolygon):
             )
             if always_text is not None and rc.textRenderFormat() == always_text:
                 draw_as_outlines = False
-        except Exception:
+        except (AttributeError, RuntimeError, TypeError):
             draw_as_outlines = True
 
         flags = empty_text_renderer_flags()

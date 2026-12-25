@@ -96,7 +96,7 @@ def is_preview_render(layout_render_context):
         return True
     try:
         return bool(layout_render_context.isPreviewRender())
-    except Exception:
+    except (AttributeError, RuntimeError, TypeError):
         return True
 
 
