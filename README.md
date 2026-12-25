@@ -56,3 +56,5 @@ Click the **Add Polygon Text Label** dropdown button in the Print Layout left To
 # QGIS 3.x (Qt5)
 & "C:\Program Files\QGIS 3.28.14\bin\python-qgis-ltr.bat" -m unittest discover -s tests -v
 ```
+## Authors
+Kyaw Naing Win, Gemini AI (Neon)
